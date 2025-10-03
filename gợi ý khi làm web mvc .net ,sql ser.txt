@@ -1,0 +1,2 @@
+gợi ý khi làm web mvc .net ,sql server thì nên
+cho tên table sql , dbset là số nhiều còn model là số ít VD: SQL SERVER , DBSET : Hotels thì model chỉ cần là Hotel là ok
